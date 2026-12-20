@@ -1,4 +1,8 @@
 # cafebricol.fr
-Dépôt propre du site des Café Bricol' à partir du 15 octobre 2027
+Dépôt du nouveau site des Café Bricol' à partir du 20 décembre 2026
+par Moumenebenamara.
+
+Premier site par
 Philippe Martorell
 martorell.philippe@gmail.com
+https://github.com/PhilippeMartorell/cafebricol.fr
