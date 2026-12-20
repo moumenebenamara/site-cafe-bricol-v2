@@ -1,0 +1,281 @@
+/* 
+ * Fonts
+ * The Slabo and Andika fonts are under SIL Open Font License:
+ * http://cafebricol.fr/static/SIL%20Open%20Font%20License.txt
+ */
+
+@font-face {
+  font-family: 'Slabo';
+  src: url('slabo.ttf');
+}
+
+@font-face {
+  font-family: 'Andika';
+  src: url('andika.ttf');
+}
+
+/* Liens généraux : contraste élevé et distinction internes / externes */
+a:link,
+a:visited {
+  color: #000000;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #c6c6c4;
+  text-decoration: underline;
+}
+
+/* Indicateur discret pour les liens externes (nouvel onglet) */
+a[target="_blank"]::after {
+  content: " ↗";
+  font-size: 0.8em;
+  display: inline-block;
+  text-decoration: none;
+}
+
+#lcarte {
+  text-align: center;
+}
+
+/* Style général : fond gris d'origine */
+body {
+  font-family: 'Andika';
+  font-size: 21px;
+  background-color: #c6c6c4;
+  text-align: justify;
+  margin: 0;
+  padding: 0 0 24px 0;
+}
+
+/* En-tête du site : hauteur maîtrisée sur PC */
+.site-header {
+  background: #97bf20 url('banner.jpg') no-repeat center center;
+  background-size: cover;
+  max-height: 190px;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 14px 18px;
+  margin: 12px 1.5% 10px 1.5%;
+  border-radius: 20px;
+  box-sizing: border-box;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.site-header h1 {
+  font-family: 'Slabo';
+  font-size: 2.3em;
+  margin: 0 0 4px;
+  color: white;
+  text-align: center;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.85);
+}
+
+.site-subtitle {
+  font-family: 'Slabo';
+  font-size: 1.35em;
+  font-weight: normal;
+  color: white;
+  text-align: center;
+  margin: 0;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.85);
+}
+
+/* Barre de navigation inter-pages : bien démarquée du bandeau et du contenu */
+.site-nav {
+  background-color: #2b3a16;
+  border: 2px solid #97bf20;
+  margin: 0 1.5% 16px 1.5%;
+  padding: 8px 12px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+  position: sticky;
+  top: 6px;
+  z-index: 100;
+}
+
+.site-nav a,
+.site-nav a:visited {
+  color: #ffffff;
+  background-color: #3f5521;
+  font-weight: bold;
+  text-decoration: none;
+  font-family: 'Andika';
+  font-size: 17px;
+  padding: 7px 14px;
+  border-radius: 9px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.site-nav a:hover,
+.site-nav a.active {
+  background-color: #97bf20;
+  color: #111111;
+}
+
+/* Index de navigation interne au sein de la page d'accueil */
+.page-index {
+  background-color: #f4f6ef;
+  border: 2px solid #97bf20;
+  margin: 0 1.5% 14px 1.5%;
+  padding: 8px 14px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 16px;
+}
+
+.page-index-label {
+  font-weight: bold;
+  color: #2b3a16;
+  margin-right: 4px;
+}
+
+.page-index a,
+.page-index a:visited {
+  color: #1f2d0e;
+  background-color: #e2ecc8;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 4px 11px;
+  border-radius: 20px;
+}
+
+.page-index a:hover {
+  background-color: #97bf20;
+  color: #111111;
+}
+
+/* Défilement fluide */
+html {
+  scroll-behavior: smooth;
+}
+
+.block {
+  scroll-margin-top: 70px;
+}
+
+/* Titres */
+h1 {
+  font-family: 'Slabo';
+  text-align: center;
+  color: #000000;
+}
+
+h2 {
+  font-family: 'Slabo';
+  text-align: center;
+  color: #000000;
+  margin-top: 0.4em;
+}
+
+p {
+  margin: 1.5% 2%;
+  padding-top: 0.2%;
+}
+
+ul {
+  margin: 1% 2%;
+}
+
+li {
+  margin-bottom: 0.5em;
+}
+
+/* Rectangles à coins arrondis : couleurs d'origine */
+div.block {
+  border-radius: 28px;
+  margin: 14px 1.5%;
+  padding: 16px 20px;
+  position: relative;
+  color: #000000;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+#vert {
+  background-color: #97bf20;
+}
+
+#bleu {
+  background-color: #3b64d6;
+}
+
+#orange {
+  background-color: #f39324;
+}
+
+#jaune {
+  background-color: #caca20c7;
+}
+
+#rose {
+  background-color: #c72bad;
+}
+
+/* Affichage sur téléphone : menu plus grand et lisible */
+@media (max-width: 768px) {
+  body {
+    font-size: 18px;
+  }
+
+  .site-header {
+    padding: 12px;
+    max-height: none;
+    min-height: 135px;
+    margin: 8px 2%;
+  }
+
+  .site-header h1 {
+    font-size: 1.75em;
+  }
+
+  .site-subtitle {
+    font-size: 1.05em;
+  }
+
+  .site-nav {
+    position: static;
+    margin: 0 2% 12px 2%;
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .site-nav a,
+  .site-nav a:visited {
+    font-size: 18px;
+    padding: 10px 14px;
+    flex: 1 1 auto;
+    text-align: center;
+  }
+
+  .page-index {
+    margin: 0 2% 12px 2%;
+    font-size: 17px;
+    padding: 10px;
+  }
+
+  .page-index a,
+  .page-index a:visited {
+    padding: 7px 12px;
+    font-size: 17px;
+  }
+
+  div.block {
+    margin: 12px 2%;
+    padding: 14px;
+    border-radius: 22px;
+  }
+}
